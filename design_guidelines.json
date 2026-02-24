@@ -1,0 +1,181 @@
+{
+  "identity": {
+    "name": "BlogInsight Pro",
+    "mission": "To provide content creators with crystal-clear, actionable intelligence through a Swiss-style, high-performance interface.",
+    "aesthetics": "Swiss Utility. High contrast, information-dense but breathable, precision-engineered.",
+    "emotional_tone": "Professional, Trustworthy, Insightful, Calm."
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "Public Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+      "h2": "text-3xl font-semibold tracking-tight",
+      "h3": "text-2xl font-semibold tracking-tight",
+      "h4": "text-xl font-medium tracking-tight",
+      "p": "text-base leading-relaxed text-muted-foreground",
+      "small": "text-sm font-medium text-muted-foreground",
+      "tiny": "text-xs font-semibold uppercase tracking-wider text-muted-foreground"
+    },
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "import_url": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Public+Sans:wght@300;400;500;600;700&display=swap"
+  },
+  "colors": {
+    "palette": {
+      "light": {
+        "background": "#ffffff",
+        "foreground": "#0f172a",
+        "card": "#ffffff",
+        "card_foreground": "#0f172a",
+        "popover": "#ffffff",
+        "popover_foreground": "#0f172a",
+        "primary": "#4338ca",
+        "primary_foreground": "#ffffff",
+        "secondary": "#f1f5f9",
+        "secondary_foreground": "#0f172a",
+        "muted": "#f1f5f9",
+        "muted_foreground": "#64748b",
+        "accent": "#f8fafc",
+        "accent_foreground": "#0f172a",
+        "destructive": "#ef4444",
+        "destructive_foreground": "#ffffff",
+        "border": "#e2e8f0",
+        "input": "#e2e8f0",
+        "ring": "#4338ca"
+      },
+      "dark": {
+        "background": "#050505",
+        "foreground": "#f8fafc",
+        "card": "#0a0a0a",
+        "card_foreground": "#f8fafc",
+        "popover": "#0a0a0a",
+        "popover_foreground": "#f8fafc",
+        "primary": "#6366f1",
+        "primary_foreground": "#ffffff",
+        "secondary": "#1e293b",
+        "secondary_foreground": "#f8fafc",
+        "muted": "#1e293b",
+        "muted_foreground": "#94a3b8",
+        "accent": "#1e293b",
+        "accent_foreground": "#f8fafc",
+        "destructive": "#7f1d1d",
+        "destructive_foreground": "#f8fafc",
+        "border": "#1e293b",
+        "input": "#1e293b",
+        "ring": "#6366f1"
+      }
+    },
+    "charts": {
+      "views": "#4338ca",
+      "users": "#10b981",
+      "posts": "#f59e0b",
+      "comments": "#ec4899"
+    },
+    "status": {
+      "success": "#10b981",
+      "warning": "#f59e0b",
+      "error": "#ef4444",
+      "info": "#3b82f6"
+    }
+  },
+  "layout_strategy": {
+    "dashboard_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6",
+    "bento_grid": {
+      "hero_card": "col-span-1 md:col-span-2 lg:col-span-2 row-span-2",
+      "standard_card": "col-span-1 row-span-1",
+      "tall_card": "col-span-1 row-span-2",
+      "wide_card": "col-span-1 md:col-span-2 row-span-1"
+    },
+    "container": "container mx-auto px-4 md:px-6 py-6 md:py-8",
+    "sidebar": {
+      "width": "w-64",
+      "collapsed_width": "w-16",
+      "style": "border-r border-border bg-card/50 backdrop-blur-xl h-screen sticky top-0"
+    },
+    "spacing": {
+      "section_gap": "gap-8",
+      "card_padding": "p-6"
+    }
+  },
+  "components": {
+    "buttons": {
+      "default": "inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50",
+      "primary": "bg-primary text-primary-foreground shadow hover:bg-primary/90",
+      "ghost": "hover:bg-accent hover:text-accent-foreground",
+      "outline": "border border-input bg-transparent shadow-sm hover:bg-accent hover:text-accent-foreground"
+    },
+    "cards": {
+      "base": "rounded-lg border bg-card text-card-foreground shadow-sm hover:shadow-md transition-shadow duration-200",
+      "header": "flex flex-col space-y-1.5 p-6",
+      "content": "p-6 pt-0"
+    },
+    "inputs": {
+      "base": "flex h-9 w-full rounded-md border border-input bg-transparent px-3 py-1 text-sm shadow-sm transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50"
+    },
+    "tables": {
+      "wrapper": "relative w-full overflow-auto rounded-md border",
+      "table": "w-full caption-bottom text-sm",
+      "header_row": "border-b transition-colors hover:bg-muted/50 data-[state=selected]:bg-muted",
+      "head_cell": "h-10 px-4 text-left align-middle font-medium text-muted-foreground [&:has([role=checkbox])]:pr-0",
+      "row": "border-b transition-colors hover:bg-muted/50 data-[state=selected]:bg-muted",
+      "cell": "p-4 align-middle [&:has([role=checkbox])]:pr-0"
+    }
+  },
+  "assets": {
+    "images": {
+      "logo_placeholder": "https://images.pexels.com/photos/28428584/pexels-photo-28428584.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "login_bg": "https://images.pexels.com/photos/28428587/pexels-photo-28428587.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "avatars": [
+        "https://images.unsplash.com/photo-1575299833801-85ce40813bac?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0JTIwZGl2ZXJzZXxlbnwwfHx8fDE3NzE4NTM4MzV8MA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1586710743864-260430279452?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0JTIwZGl2ZXJzZXxlbnwwfHx8fDE3NzE4NTM4MzV8MA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1657771072153-878f8b0ce74a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0JTIwZGl2ZXJzZXxlbnwwfHx8fDE3NzE4NTM4MzV8MA&ixlib=rb-4.1.0&q=85"
+      ],
+      "post_thumbnails": [
+        "https://images.pexels.com/photos/8250837/pexels-photo-8250837.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "https://images.pexels.com/photos/7987845/pexels-photo-7987845.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      ]
+    },
+    "icons": "lucide-react"
+  },
+  "interactions": {
+    "hover_effects": "hover:-translate-y-0.5 hover:shadow-lg transition-all duration-300 ease-out",
+    "active_states": "active:scale-95 transition-transform duration-100",
+    "page_transition": "animate-in fade-in slide-in-from-bottom-4 duration-500",
+    "chart_animation": "animate-in zoom-in-95 duration-700 delay-100"
+  },
+  "accessibility": {
+    "contrast_check": "Ensure 4.5:1 for normal text, 3:1 for large text.",
+    "focus_visible": "focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
+    "aria_labels": "All interactive elements must have aria-label if text is not descriptive enough."
+  },
+  "universal_guidelines": [
+    "Do not use gradients for backgrounds; use solid colors or subtle patterns.",
+    "Use 'Manrope' for all headings and 'Public Sans' for body text.",
+    "Ensure all interactive elements have a 'data-testid' attribute.",
+    "Do not use 'transparent' backgrounds for headers or overlays; use blur or solid colors.",
+    "Maximize the use of whitespace; avoid clutter.",
+    "Use 'sonner' for toast notifications.",
+    "Components must use named exports.",
+    "Pages must use default exports.",
+    "Charts should use 'recharts' library.",
+    "Use 'lucide-react' for icons."
+  ],
+  "instructions_to_main_agent": [
+    "You are working with .js files, not .tsx. Adjust imports and file extensions accordingly.",
+    "Implement the 'Dashboard' with a Bento Grid layout.",
+    "Use the provided image URLs for placeholders.",
+    "Ensure the 'Login' and 'Register' pages use the abstract 3D background image.",
+    "The 'Sidebar' should be responsive and collapsible.",
+    "Implement 'Dark/Light' mode toggle using the provided CSS variables.",
+    "Use 'Shadcn UI' logic for components but apply the custom Tailwind classes defined in 'components' section.",
+    "Charts should be interactive and responsive."
+  ]
+}
